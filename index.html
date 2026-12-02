@@ -49,12 +49,18 @@ nav .scroll a:hover{background:var(--line)}
 /* hero */
 .hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:flex-end;color:#fff;background:#2b3a33 url(img/braided.jpg) center 60%/cover}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,58,46,0) 30%,rgba(31,58,46,.72) 72%,rgba(31,58,46,.94) 92%,#1f3a2e 100%)}
-.hero .wrap{position:relative;width:100%;padding:0 max(5vw,18px) clamp(36px,6vw,80px)}
-.hero h1{font-size:clamp(46px,8vw,96px);font-weight:800;letter-spacing:-.02em}
+.hero .wrap{position:relative;width:100%;padding:clamp(28px,4vw,56px) max(5vw,18px) clamp(40px,6vw,80px)}
+.hero h1{font-size:clamp(40px,5vw,68px);font-weight:800;letter-spacing:-.02em}.nm{white-space:nowrap}
 .hero .role{font-size:clamp(18px,2.2vw,23px);max-width:52ch;margin:.6em 0 1.2em;color:#e5eee9}
-.pron{font-size:.6em;font-weight:500;letter-spacing:0;white-space:nowrap}
+.pron{font-size:.5em;font-weight:500;letter-spacing:0;white-space:nowrap;color:#dfe9e3}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,5vw,72px);align-items:center}
+.hside{display:flex;flex-direction:column;align-items:center}
+.me-pic{display:block;width:clamp(220px,24vw,340px);height:clamp(220px,24vw,340px);border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 12px 36px rgba(0,0,0,.4)}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr);gap:24px}.hside{order:-1}.me-pic{width:180px;height:180px}}
+@media(max-width:480px){.hero h1{font-size:34px}}
+@media(max-width:860px){.htext{text-align:center}.htext .creds,.htext .btns{justify-content:center}.hero .role{margin-inline:auto}}
 .creds{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.creds span{font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;backdrop-filter:blur(4px)}
-.social{display:flex;justify-content:center;gap:12px;margin-top:22px}.social a{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;transition:transform .15s}.social a:hover{transform:translateY(-2px)}.social img{width:26px;height:26px;object-fit:contain;display:block}
+.social{display:flex;justify-content:center;gap:14px;margin-top:22px}.social a{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;transition:transform .15s}.social a:hover{transform:translateY(-2px)}.social img{width:26px;height:26px;object-fit:contain;display:block}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;background:#fff;color:#15201b}
 .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
@@ -148,15 +154,20 @@ footer h2{color:#fff}
 
 <header class="hero">
 <span class="cap">Braided gravel-bed river, Southern Alps, Aotearoa New Zealand</span>
-<div class="wrap">
-<h1>Arindam Biswas <span class="pron">(He/Him)</span></h1>
+<div class="wrap hgrid">
+<div class="htext">
+<h1><span class="nm">Arindam Biswas</span></h1>
 <div class="creds"><span>PhD, Geosciences · University of Cologne</span><span>Geomorphology</span><span>Geochronology</span></div>
 <p class="role">I study how tectonics, climate, and rock type shape the Earth’s surface. I combine field observations, geochronology, and remote sensing to investigate erosion, sediment transport and storage, and landscape evolution across timescales.</p>
 <div class="btns"><a class="btn" href="#research">See my research</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+</div>
+<div class="hside">
+<img class="me-pic" src="img/portrait.jpg" alt="Portrait of Arindam Biswas in the field, New Zealand" width="340" height="340">
 <div class="social">
 <a href="https://scholar.google.com/citations?user=ngK1xGIAAAAJ&amp;hl=en" aria-label="Google Scholar profile" title="Google Scholar"><img src="img/scholar.png" alt=""></a>
 <a href="https://www.researchgate.net/profile/Arindam-Biswas-4" aria-label="ResearchGate profile" title="ResearchGate"><img src="img/researchgate.png" alt=""></a>
 <a href="https://www.linkedin.com/in/arindam-biswas-35899b9a/" aria-label="LinkedIn profile" title="LinkedIn"><img src="img/linkedin.png" alt=""></a>
+</div>
 </div>
 </div>
 </header>
