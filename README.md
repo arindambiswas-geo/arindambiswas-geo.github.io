@@ -1,4 +1,4 @@
-# Arindam Biswas — personal website
+# Arindam Biswas-Personal Website
 
 Hi there!
 
