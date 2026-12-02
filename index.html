@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Arindam Biswas, geomorphologist: luminescence-based sediment tracing, cosmogenic nuclides, erosion and landscape evolution in tectonically active mountain belts.">
+<title>Arindam Biswas — Geomorphologist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, outdoors — a field scientist's page, not a corporate CV
+   IDEA: a source-to-sink transect, hillslope to floodplain, like a field notebook page
+   PICTURE: full-bleed braided-river drone shot, then a drawn catchment cross-section
+   COLOUR and TYPE: greywacke white ground, native-bush green bands, glacial teal, feldspar-orange signal accent; Archivo + Public Sans
+   LAYOUT: hero photo band, research with diagram, publications, path, fieldwork gallery, skills, contact */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfbf8,#0f1613);--ink:light-dark(#15201b,#e6ece8);--mut:light-dark(#4f5d56,#a3b2aa);
+--line:light-dark(#dde3df,#26332d);--bush:light-dark(#1f3a2e,#152a21);--bushInk:#eef3ef;
+--glacier:light-dark(#2a8597,#5ec1d1);--sig:light-dark(#c8522b,#ee8a5e);--card:light-dark(#ffffff,#16201c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:.6em}
+h3{font-size:19px;font-weight:700}
+a{color:var(--glacier);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sig);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,104px) max(5vw,18px)}
+.lede{font-size:19px;max-width:62ch;color:var(--mut)}
+p{max-width:70ch}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px)}
+nav b{font-family:Archivo;font-weight:800;font-size:17px;margin-right:auto;white-space:nowrap}
+.scroll{overflow-x:auto;display:flex;gap:4px;scrollbar-width:none}.scroll a{flex:none}
+nav .scroll a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 10px;border-radius:6px}
+nav .scroll a:hover{background:var(--line)}
+.burger{display:none;width:46px;height:46px;border:0;background:transparent;color:var(--ink);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;border-radius:8px}
+.burger span{display:block;width:24px;height:2.5px;background:currentColor;border-radius:2px;transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+@media(max-width:760px){nav .wrap{flex-wrap:wrap;padding-block:6px}.burger{display:flex}
+#menu{display:none;width:100%;flex-direction:column;gap:0;padding:4px 0 10px;overflow:visible}
+#menu.open{display:flex}#menu a{padding:12px 6px;font-size:17px;border-top:1px solid var(--line);border-radius:0}}
+/* hero */
+.hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:flex-end;color:#fff;background:#2b3a33 url(img/braided.jpg) center 60%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,58,46,0) 30%,rgba(31,58,46,.72) 72%,rgba(31,58,46,.94) 92%,#1f3a2e 100%)}
+.hero .wrap{position:relative;width:100%;padding:0 max(5vw,18px) clamp(36px,6vw,80px)}
+.hero h1{font-size:clamp(46px,8vw,96px);font-weight:800;letter-spacing:-.02em}
+.hero .role{font-size:clamp(18px,2.2vw,23px);max-width:52ch;margin:.6em 0 1.2em;color:#e5eee9}
+.pron{font-size:.6em;font-weight:500;letter-spacing:0;white-space:nowrap}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}.creds span{font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;backdrop-filter:blur(4px)}
+.social{display:flex;justify-content:center;gap:12px;margin-top:22px}.social a{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;transition:transform .15s}.social a:hover{transform:translateY(-2px)}.social img{width:26px;height:26px;object-fit:contain;display:block}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;background:#fff;color:#15201b}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.cap{position:absolute;right:max(5vw,18px);top:20px;font-size:13px;color:#fff;opacity:.85;text-shadow:0 1px 4px #000}
+/* facts strip */
+.facts{background:#1f3a2e;color:var(--bushInk)}
+.facts .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:32px max(5vw,18px)}
+.facts div{font-size:16px;color:#c9d9cf}.facts strong{display:block;font:700 22px/1.25 Archivo;color:#fff;margin-bottom:2px}
+/* research */
+.res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.fig{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.fig svg{display:block;width:100%;height:auto}
+.keys{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;font-size:15px}
+.keys li{display:flex;gap:10px;align-items:flex-start}
+.dot{flex:none;width:14px;height:14px;border-radius:50%;margin-top:5px}
+.interests{display:grid;gap:14px;margin-top:24px}
+.interests div{border-left:3px solid var(--glacier);padding-left:14px}
+.how{}
+.hh{font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:28px}
+.step{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;margin-bottom:clamp(44px,6vw,72px)}
+.step.wide{grid-template-columns:minmax(0,1fr);gap:20px;margin-bottom:0}
+.step h4{font:700 21px/1.2 Archivo,sans-serif;margin:0 0 10px}
+.step h5{font:700 18px/1.25 Archivo,sans-serif;margin:8px 0 6px}
+.step p{margin:0 0 .8em}
+.pic{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(10px,2vw,22px)}
+.pic img{display:block;width:100%;height:auto}
+.pic figcaption{font-size:13px;color:#5d6964;text-align:right;margin-top:8px}
+.scen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+.scen p{color:var(--mut);font-size:16px}
+.step.wide p{text-align:justify;hyphens:auto;max-width:none}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.t1{background:#e9e6e3;color:#4b3f38}.t2{background:#f6ecc4;color:#5c4a05}
+.hyp{background:var(--bush);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hyp span{font-size:14px;color:#8fd3df;font-weight:600}
+.hyp p{font:700 clamp(20px,2.6vw,28px)/1.3 Archivo,sans-serif;margin:6px 0 0;max-width:56ch}
+/* pubs */
+.alt{background:light-dark(#f1f4f1,#121b17)}
+.pubs{display:grid;gap:14px}
+.pub{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.pub .st{font:700 14px/1.3 Archivo;color:var(--sig)}
+.pub .st small{display:block;color:var(--mut);font:400 14px "Public Sans"}
+.pub h3{font-size:18px;line-height:1.3;margin-bottom:4px}
+.pub p{margin:0;font-size:15px;color:var(--mut)}
+.me{font-weight:600;color:var(--ink)}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.filt button{font:600 15px "Public Sans";min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+details{margin-top:28px}summary{cursor:pointer;font:700 18px Archivo;min-height:44px;display:flex;align-items:center}
+.talks{padding-left:1.1em;font-size:15px;color:var(--mut)}.talks li{margin:.6em 0}
+/* path */
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,64px)}
+.tl{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 26px 22px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--glacier)}
+.tl .when{font-size:14px;color:var(--mut);white-space:nowrap}
+.tl p{margin:.3em 0 0;font-size:15px;color:var(--mut)}
+/* field */
+.field{background:var(--bush);color:var(--bushInk)}
+.field h2{color:#fff}.field .lede{color:#c4d4cb}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-top:28px;padding-bottom:8px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(86%,880px);scroll-snap-align:start;margin:0}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;background:#2b3a33}
+.gal figcaption{font-size:15px;color:#c4d4cb;margin-top:10px;max-width:60ch}
+.galnav{display:flex;gap:10px;margin-top:14px}
+.galnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:transparent;color:#fff;font-size:20px;cursor:pointer}
+.trips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.trip{border-top:1px solid rgba(255,255,255,.22);padding-top:14px}
+.trip h3{color:#fff;font-size:17px}.trip .when{color:#8fd3df;font-size:14px}
+.trip p{font-size:14.5px;color:#c4d4cb;margin:.4em 0 0}
+/* skills */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,4vw,48px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tags span{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.list{padding:0;list-style:none;margin:12px 0 0;font-size:15px}.list li{padding:10px 0;border-top:1px solid var(--line)}
+.list b{display:block;color:var(--ink)}.list span{color:var(--mut)}
+/* contact */
+footer{background:#0d1512;color:#dfe8e3}
+footer h2{color:#fff}
+.mail{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+.mail a{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:10px;background:#1c2a24;color:#bfe8ef;text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.small{font-size:14px;color:#8fa398}
+@media(max-width:900px){.res,.cols,.step,.scen{grid-template-columns:minmax(0,1fr)}.grid3,.trips{grid-template-columns:minmax(0,1fr)}.facts .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.pub{grid-template-columns:minmax(0,1fr);gap:6px}.hero{min-height:78vh}.cap{display:none}.gal figure{flex-basis:92%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Arindam Biswas</b>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<div class="scroll" id="menu"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#path">Education &amp; Work</a><a href="#fieldwork">Fieldwork</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero">
+<span class="cap">Braided gravel-bed river, Southern Alps, Aotearoa New Zealand</span>
+<div class="wrap">
+<h1>Arindam Biswas <span class="pron">(He/Him)</span></h1>
+<div class="creds"><span>PhD, Geosciences · University of Cologne</span><span>Geomorphology</span><span>Geochronology</span></div>
+<p class="role">I study how tectonics, climate, and rock type shape the Earth’s surface. I combine field observations, geochronology, and remote sensing to investigate erosion, sediment transport and storage, and landscape evolution across timescales.</p>
+<div class="btns"><a class="btn" href="#research">See my research</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+<div class="social">
+<a href="https://scholar.google.com/citations?user=ngK1xGIAAAAJ&amp;hl=en" aria-label="Google Scholar profile" title="Google Scholar"><img src="img/scholar.png" alt=""></a>
+<a href="https://www.researchgate.net/profile/Arindam-Biswas-4" aria-label="ResearchGate profile" title="ResearchGate"><img src="img/researchgate.png" alt=""></a>
+<a href="https://www.linkedin.com/in/arindam-biswas-35899b9a/" aria-label="LinkedIn profile" title="LinkedIn"><img src="img/linkedin.png" alt=""></a>
+</div>
+</div>
+</header>
+
+
+<section class="band" id="research"><div class="wrap">
+<div class="how">
+<h2>Luminescence-based sediment tracing</h2>
+<div class="step">
+<figure class="pic"><img src="img/battery.png" alt="Battery analogy: grains leave the mountain source fully charged and lose stored energy with transport distance and sunlight exposure" loading="lazy"><figcaption>© Arindam Biswas</figcaption></figure>
+<div>
+<h4>Working principle</h4>
+<p>Minerals such as feldspar store energy from natural radiation. Picture each grain as a rechargeable battery: when it is released from its source rock, the battery is full.</p>
+<p>Once the grain reaches the river and sees daylight, that stored energy starts to drain. The farther a grain travels, and the longer it is exposed to sunlight, the emptier its battery becomes.</p>
+<p>By sampling sediment along a river, we can read these charge levels to work out transport pathways and how fast sediment moves through the landscape.</p>
+</div>
+</div>
+
+<div class="step wide">
+<div>
+<h4>Luminescence signature of hillslope processes</h4>
+<p>Building on the above-mentioned analogy, we ask: does the degree of luminescence signal resetting (bleaching), which leaves grains with different energy levels depending on how and how far they were transported, track erosion rate and reveal how hillslopes are eroding?</p>
+</div>
+<figure class="pic"><img src="img/scenarios.png" alt="Two scenarios: high uplift and landsliding give a broad dose distribution with many saturated grains; low uplift with soil creep gives a narrow distribution of well-bleached grains" loading="lazy"><figcaption>© Arindam Biswas</figcaption></figure>
+<div class="scen">
+<div><span class="tag t1">Scenario 1</span><h5>High uplift, high erosion</h5><p>Landsliding is the dominant mechanism of hillslope erosion, delivering a mixture of grain populations from different source depths to the fluvial network. Because this rapid sediment transfer allows only limited exposure to sunlight, the single-grain luminescence dose distribution of a floodplain sample is broad and multi-modal: a few grains are well bleached, with little stored energy remaining, while many are saturated, their batteries still almost full.</p></div>
+<div><span class="tag t2">Scenario 2</span><h5>Low uplift, low erosion</h5><p>Slow, diffusive processes such as soil creep and bioturbation keep grains near the surface for a long time, giving them ample opportunity to bleach. The resulting dose distribution is narrower, with a pronounced peak at low equivalent doses from well-bleached grains with little stored energy remaining.</p></div>
+</div>
+</div>
+
+</div>
+</div></section>
+
+<section class="band alt" id="publications"><div class="wrap">
+<h2>Publications</h2>
+<div class="filt" role="group" aria-label="Filter publications">
+<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="Published">Published</button><button aria-pressed="false" data-f="Under review">Under review</button><button aria-pressed="false" data-f="In preparation">In preparation</button>
+</div>
+<div class="pubs" id="pubs"></div>
+<details><summary>Conference presentations (7)</summary><ol class="talks" id="talks"></ol></details>
+</div></section>
+
+<section class="band" id="path"><div class="wrap">
+<h2>Education &amp; Work</h2>
+<div class="cols">
+<div><h3 style="margin-bottom:18px">Education</h3><ul class="tl" id="edu"></ul></div>
+<div><h3 style="margin-bottom:18px">Work</h3><ul class="tl" id="work"></ul></div>
+</div>
+</div></section>
+
+<section class="band field" id="fieldwork"><div class="wrap">
+<h2>In the field</h2>
+<p class="lede">In February–March 2023 I sampled modern floodplains of twenty rivers across the Southern Alps of New Zealand for luminescence and cosmogenic nuclide analysis, with a focus on landslide dynamics. A few views from the drone.</p>
+<div class="gal" id="gal" tabindex="0" aria-label="Field photographs">
+<figure><img src="img/braided.jpg" alt="Wide braided river with grey gravel bars between farmland and mountains" loading="lazy"><figcaption>A braided gravel-bed river leaving the range front, where hillslope sediment is spread across wide active bars.</figcaption></figure>
+<figure><img src="img/meander.jpg" alt="Single-thread river bending past gravel point bars below forested slopes" loading="lazy"><figcaption>A single-thread river winding past gravel point bars beneath forested hillslopes.</figcaption></figure>
+<figure><img src="img/valley.jpg" alt="Braided channel in a narrow forested valley with transmission towers" loading="lazy"><figcaption>Multi-channel reach in a steep, forested valley in the heart of the range.</figcaption></figure>
+<figure><img src="img/outcrop.jpg" alt="Field geologist beside a tall cut bank of tilted layered strata under gravels" loading="lazy"><figcaption>A river-cut exposure: tilted, well-bedded strata truncated by a cap of rounded terrace gravels.</figcaption></figure>
+</div>
+<div class="galnav"><button id="prev" aria-label="Previous photo">←</button><button id="next" aria-label="Next photo">→</button></div>
+<div class="trips" id="trips"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+<h2>Skills, teaching &amp; service</h2>
+<div class="grid3">
+<div><h3>Laboratory</h3><div class="tags" id="lab"></div>
+<h3 style="margin-top:26px">Software</h3><div class="tags" id="sw"></div>
+<h3 style="margin-top:26px">Languages</h3><div class="tags" id="lang"></div></div>
+<div><h3>Teaching</h3><ul class="list" id="teach"></ul>
+<h3 style="margin-top:26px">Academic service</h3><ul class="list" id="svc"></ul></div>
+<div><h3>Grants &amp; achievements</h3><ul class="list" id="aw"></ul></div>
+</div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap">
+<h2>Let's talk</h2>
+<p style="color:#bfcfc6">Get in touch about research, collaborations or opportunities in geomorphology, geochronology and sediment routing.</p>
+<div class="mail"><a href="mailto:arindambiswas.geo@gmail.com">arindambiswas.geo@gmail.com</a><a href="mailto:abiswas3@uni-koeln.de">abiswas3@uni-koeln.de</a></div>
+<p class="small">All photographs © WEARING DOWN Project (DFG: 490899032 &amp; ANR: 21-CE01-0020).</p>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const me=s=>s.replace(/Biswas, A\./g,'<span class="me">Biswas, A.</span>');
+const pubs=[
+["Published","2026","A probabilistic framework for the estimation of specific stream power and its implications for sediment transport processes","Guha, S., Kaushal, R. K., Biswas, A., and Galia, T.","Geomorphology, 110533","https://doi.org/10.1016/j.geomorph.2026.110533"],
+["Published","2026","Novel insights into the post-IR IRSL200 signal bleachability of single-grain K-feldspars in fluvial modern analogues from the Southern Central Andes, Chile","Biswas, A., Riedesel, S., Karman-Besson, L., Hellers, M., Guyez, A., Bonnet, S., Reimann, T.","Geochronology, 8, 297–312","https://doi.org/10.5194/gchron-8-297-2026"],
+["Published","2026","Influence of lateral input of sediments on longitudinal luminescence signal in a river (Rakaia River, Aotearoa New Zealand)","Karman-Besson, L., Guyez, A., Biswas, A., Riedesel, S., Allèbe, M., Brill, D., Reimann, T., Bonnet, S.","Geophysical Research Letters, 53, e2025GL119886","https://doi.org/10.1029/2025GL119886"],
+["Published","2021","Implications of the ongoing rock uplift in NW Himalayan interiors","Dey, S., Thiede, R. C., Biswas, A., Chauhan, N., Chakravarti, P., and Jain, V.","Earth Surface Dynamics, 9(3), 463–485","https://doi.org/10.5194/esurf-9-463-2021"],
+["Under review","","Tracing hillslope processes from fluvial sediments using combined single-grain luminescence and terrestrial cosmogenic nuclide-derived erosion rates in tectonically active landscapes","Biswas, A., Guyez, A., Karman-Besson, L., Riedesel, S., Binnie, S., Norton, K., Carretier, S., Heinze, S., Bonnet, S., and Reimann, T.","Earth and Planetary Science Letters",""],
+["Under review","","Sediment input and transfer in the Rio Ñuble (Chile) in response to the June 2023 extreme hydrological event revealed by luminescence","Karman-Besson, L., Biswas, A., Guyez, A., Riedesel, S., Carretier, S., Marc, O., Allèbe, M., Harries, R., Reimann, T., and Bonnet, S.","Geology",""],
+["In preparation","","Lost in transit or delivered intact: how sediment routing efficiency shapes erosional records in mountain catchments","Biswas, A., Karman-Besson, L., Guyez, A., Binnie, S., Fülöp, R., Norton, K., Riedesel, S., Bonnet, S., and Reimann, T.","Intended for Science Advances",""]];
+const draw=f=>{$('pubs').innerHTML=pubs.filter(p=>f==='all'||p[0]===f).map(p=>`<article class="pub"><div class="st">${p[0]}<small>${p[1]}</small></div><div><h3>${p[5]?`<a href="${p[5]}">${p[2]}</a>`:p[2]}</h3><p>${me(p[3])} <em>${p[4]}</em></p></div></article>`).join('')};
+draw('all');
+document.querySelectorAll('.filt button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filt button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.f)}));
+const talks=[
+["COSMO2026, Aix-en-Provence, France","Contrasting millennial-scale sediment dynamics across the Main Divide in the Southern Alps of New Zealand"],
+["EGU General Assembly 2026, Vienna","Quantifying sediment production and storage dynamics in the tectonically active Southern Alps of New Zealand"],
+["UKLED 2025, St Andrews, UK","Linking single-grain luminescence and erosion rates to understand erosion and sediment dynamics in tectonically active landscapes"],
+["EGU General Assembly 2025, Vienna","Linking single-grain luminescence and erosion rates to understand erosional and sediment dynamics in the Southern Central Andes, Chile"],
+["UKLum 2024, Oxford, UK","Insights into the post-IR IRSL signal bleaching behaviour: a perspective on Earth surface process tracing using single grains of K-feldspar"],
+["Cosmo 2024, Cologne, Germany","Quantifying catchment-wide erosion rates and hillslope processes by combining single-grain luminescence and cosmogenic ¹⁰Be"],
+["17th International LED Conference 2023, Copenhagen","Understanding sediment transport using the pIRIR signal from feldspar single grains supported by terrestrial cosmogenic radionuclides"]];
+$('talks').innerHTML=talks.map(t=>`<li><b style="color:var(--ink)">${t[1]}</b><br>${t[0]}</li>`).join('');
+const tl=a=>a.map(x=>`<li><span class="when">${x[0]}</span><h3>${x[1]}</h3><p><b>${x[2]}</b>${x[3]?'<br>'+x[3]:''}</p></li>`).join('');
+$('work').innerHTML=tl([
+["09/2022 – 09/2026","University research assistant","University of Cologne, Germany","Developed luminescence-based approaches for tracing hillslope erosion, sediment transfer and provenance in mountain catchments of the Chilean Andes and the Southern Alps of New Zealand."],
+["06/2021 – 07/2022","Junior research fellow","IIT Gandhinagar, India","Tectonic and climatic controls on surface processes in the Sutlej Valley, NW Himalaya: fieldwork, luminescence and in-situ cosmogenic sample preparation."],
+["05/2018 – 06/2018","Summer research fellow","IIT Gandhinagar, India","GIS-based topographic analysis of the NW Himalaya to assess tectonic activity."]]);
+$('edu').innerHTML=tl([
+["09/2022 – 09/2026","PhD, Geosciences","University of Cologne, Germany","Imprint of hillslope processes in fluvial deposits: insights from single-grain luminescence and cosmogenic nuclides in tectonically active mountain belts."],
+["07/2017 – 06/2020","M.Sc. Tech., Applied Geology","IIT (ISM) Dhanbad, India","Fluid inclusion study of auriferous quartz veins, North Singhbhum Mobile Belt."],
+["07/2014 – 06/2017","B.Sc. (Honours), Geology","University of Calcutta, India","First-class honours; minors in Mathematics and Physics."]]);
+const trips=[
+["Southern Alps, New Zealand","02–03/2023","Floodplain sampling across twenty rivers for luminescence and cosmogenic nuclides, focused on landslide dynamics."],
+["Southern Pyrenees, Spain","06/2023","Terrace sampling for palaeo-erosion rates from in-situ cosmogenic krypton in zircon."],
+["NW Himalaya, India","04/2022","Terraces and floodplains of the Sutlej River, reconstructing centennial-to-millennial erosion rate changes."],
+["Western Ghats, India","02/2022","Grain-size and river morphometry analysis along the Netravati River."],
+["Singhbhum Shear Zone, India","09/2018","Mapping and sampling auriferous hydrothermal deposits for petrography and fluid inclusions."],
+["Gondwana basins, Eastern India","12/2017","Mapping Gondwana sedimentary units for stratigraphic and structural interpretation."]];
+$('trips').innerHTML=trips.map(t=>`<div class="trip"><span class="when">${t[1]}</span><h3>${t[0]}</h3><p>${t[2]}</p></div>`).join('');
+const tags=(id,a)=>$(id).innerHTML=a.map(x=>`<span>${x}</span>`).join('');
+tags('lab',["Single-grain luminescence dating","In-situ cosmogenic nuclides","micro-XRF","Electron probe microanalysis","Optical microscopy","Fluid inclusion microthermometry","Rock mechanics"]);
+tags('sw',["ArcGIS","QGIS","R","MATLAB","Google Earth Engine","Inkscape","Microsoft Office"]);
+tags('lang',["Bengali (native)","English","Hindi","German (basic)"]);
+const li=(id,a)=>$(id).innerHTML=a.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('');
+li('teach',[["Teaching assistant, IIT Gandhinagar","Sedimentology & Sequence Stratigraphy; Introduction to Geology (2021–22)"],["Online mentor, All India M.Sc. Geology Entrance Guide","Modules in geomorphology, hydrogeology and engineering geology (2020–21)"]]);
+li('svc',[["EGU Geomorphology Division ECS team","Workshops and blog coordination, since 06/2026"],["Council member, GSGS, University of Cologne","Representative of the Institute of Geography, 2024–26"],["Organising committee, We Are All Trapped","International luminescence early-career community, since 2022"]]);
+li('aw',[["GSGS travel grant, 2026","€1,345 to present at COSMO2026, Aix-en-Provence"],["GSGS travel grant, 2025","€1,100 to attend EGU General Assembly, Vienna"],["CSIR-NET Earth Sciences, 2021","All India Rank 112 of ~6,500; Junior Research Fellowship"],["IIT-JAM Geology, 2017","All India Rank 67 of ~2,000"]]);
+const bg=$('burger'),menu=$('menu'),setM=o=>{menu.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Close menu':'Open menu')};
+bg.addEventListener('click',()=>setM(!menu.classList.contains('open')));
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setM(false)));
+const gal=$('gal'),step=d=>{const f=gal.querySelector('figure');gal.scrollBy({left:d*(f.offsetWidth+16),behavior:'smooth'})};
+$('prev').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});
+}
+</script>
+</body>
+</html>
