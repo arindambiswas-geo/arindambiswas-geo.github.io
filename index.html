@@ -116,6 +116,9 @@ details{margin-top:28px}summary{cursor:pointer;font:700 18px Archivo;min-height:
 .tl li{position:relative;padding:0 0 26px 22px}
 .tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--glacier)}
 .tl .when{font-size:14px;color:var(--mut);white-space:nowrap}
+.vh{margin:40px 0 18px}
+.visits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;border-left:0}.visits li{border-left:2px solid var(--line);padding-bottom:4px}
+@media(max-width:900px){.visits{grid-template-columns:minmax(0,1fr)}}
 .tl p{margin:.3em 0 0;font-size:15px;color:var(--mut)}
 /* field */
 .field{background:var(--bush);color:var(--bushInk)}
@@ -216,6 +219,8 @@ footer h2{color:#fff}
 <div><h3 style="margin-bottom:18px">Education</h3><ul class="tl" id="edu"></ul></div>
 <div><h3 style="margin-bottom:18px">Work</h3><ul class="tl" id="work"></ul></div>
 </div>
+<h3 class="vh">International research visits</h3>
+<ul class="tl visits" id="visits"></ul>
 </div></section>
 
 <section class="band field" id="fieldwork"><div class="wrap">
@@ -244,10 +249,10 @@ footer h2{color:#fff}
 </div></section>
 
 <footer class="band" id="contact"><div class="wrap">
-<h2>Let's connect</h2>
+<h2>Let's talk</h2>
 <p style="color:#bfcfc6">Get in touch about research, collaborations or opportunities in geomorphology, geochronology and sediment routing.</p>
 <div class="mail"><a href="mailto:arindambiswas.geo@gmail.com">arindambiswas.geo@gmail.com</a><a href="mailto:abiswas3@uni-koeln.de">abiswas3@uni-koeln.de</a></div>
-<p class="small">All field photographs © WEARING DOWN Project (DFG: 490899032 &amp; ANR: 21-CE01-0020).</p>
+<p class="small">All photographs © WEARING DOWN Project (DFG: 490899032 &amp; ANR: 21-CE01-0020).</p>
 </div></footer>
 
 <script>
@@ -279,6 +284,10 @@ $('work').innerHTML=tl([
 ["09/2022 – 09/2026","University research assistant","University of Cologne, Germany","Developed luminescence-based approaches for tracing hillslope erosion, sediment transfer and provenance in mountain catchments of the Chilean Andes and the Southern Alps of New Zealand."],
 ["06/2021 – 07/2022","Junior research fellow","IIT Gandhinagar, India","Tectonic and climatic controls on surface processes in the Sutlej Valley, NW Himalaya: fieldwork, luminescence and in-situ cosmogenic sample preparation."],
 ["05/2018 – 06/2018","Summer research fellow","IIT Gandhinagar, India","GIS-based topographic analysis of the NW Himalaya to assess tectonic activity."]]);
+$('visits').innerHTML=tl([
+["01/06/2024 – 30/06/2024 · 30 days","Landscape evolution modelling","Géosciences Environnement Toulouse, France","Research stay to learn landscape evolution modelling."],
+["01/06/2023 – 30/06/2023 · 30 days","Cosmogenic nuclide analysis","Géosciences Environnement Toulouse, France","Research stay for formal analysis and interpretation of cosmogenic nuclide samples."],
+["15/03/2023 – 10/04/2023 · 27 days","Cosmogenic sample preparation","Victoria University of Wellington, New Zealand","Research stay for initial preparation of cosmogenic nuclide samples collected during my field trip to the Southern Alps of New Zealand."]]);
 $('edu').innerHTML=tl([
 ["09/2022 – 09/2026","PhD, Geosciences","University of Cologne, Germany","Imprint of hillslope processes in fluvial deposits: insights from single-grain luminescence and cosmogenic nuclides in tectonically active mountain belts."],
 ["07/2017 – 06/2020","M.Sc. Tech., Applied Geology","IIT (ISM) Dhanbad, India","Fluid inclusion study of auriferous quartz veins, North Singhbhum Mobile Belt."],
